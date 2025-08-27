@@ -1,0 +1,373 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/0bc2e1a3ef.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="IMAGE/untitled-2-002-copyiiiooloo.png" class="logo">
+                <ul id="sidemenu">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <div class="container">
+                        <!-- ------------------- 
+                        <h1>Dark Mode / Light Mode Toggle</h1>
+                        <button id="mode-toggle">Switch to Dark Mode</button>
+                    </div>----------------------->
+                    <i class="fa-solid fa-square-xmark" onclick="closemenu()"></i>
+                </ul>
+                <span>
+                <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+            </span>
+            </nav>
+
+
+<button style="position:fixed; bottom:20px; right:20px; padding:10px; border-radius:50%; background:#f10505; color:white; font-size:20px;">Say Scroll Down , Go To Contact
+  🎤
+</button>
+
+
+
+            <div class="header-text">
+                <h1>Data Analyst</h1> <!---Data Scientist and Analytics-->
+                <h1>Hi, I'm <span>Nikhilesh Bhandari</span><br> From India </h1>
+            </div>
+        </div>
+    </div>
+<!-------------------About-------------------->
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="IMAGE/IMG-20240126-WA0001.png" alt="">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>Proficient in statistical analysis and data visualization with a strong foundation in Python, SQL, and advanced data analytics tools. Adept at building predictive models, identifying trends, and delivering actionable insights to optimize processes and solve complex problems. Highly skilled in translating complex datasets into business strategies and process improvements, while collaborating effectively with cross-functional teams to achieve organizational goals.</p>
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links"onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                           <li><span>Language</span><br>Pyhton and SQL</li>
+                           <li><span>Tools</span><br>Power Bi and MS Excel</li>
+                           <li><span>Platform</span><br>Visual Studio Code and Jupyter Notebook</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                           <li><span>Project</span><br>Pizza Sales Analysis</li>
+                           <li><span>Project</span><br>Car Market Analysis</li>
+                           <li><span>Project</span><br>Sales Analysis</li>
+                        </ul>
+                    </div>
+                    <div class="tab-contents" id="education">
+                        <ul>
+                           <li><span>Education</span><br>BSC.IT From Hemvati Nandan Bahuguna Garhwal University</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!------------------Service------------------->
+    <div id="services">
+        <div class="container">
+            <h1 class="sub-title">My Service</h1>
+            <div class="services-list">
+                <div>
+                    <i class="fa-solid fa-code"></i>
+                    <h2>Data Analytics</h2>
+                    <p style="font-size: 18px;">Data analysis involves inspecting, cleaning, transforming, and modeling data to discover useful information, inform conclusions, and support decision-making. It is a critical process in various fields like business, science, and engineering.</p>
+                    <p style="font-size: 16px;"> DATA CLEANING : Preparing data for analysis by removing errors, fixing formatting, and handling missing values</p>
+                    <P style="font-size: 16px;"> DATA EXPLORATION AND ANALYSIS : Using statistical tools to identify patterns, relationships, and trends</P>
+                    <P style="font-size: 16px;"> DATA VISUALISATION : Creating charts, graphs, and dashboards to present data findings</P>
+                    <P style="font-size: 16px;"> REPORTING : Preparing reports and presentations to communicate findings to stakeholders</P>
+                    <P style="font-size: 16px;"> COLLABORATION : Working with other departments to understand their data needs</P>
+                    <a href="https://www.simplilearn.com/data-analyst-job-description-article">Learn More</a>
+            </div>
+
+            <!-----
+            <div>
+                    <i class="fa-solid fa-crop"></i>
+                    <h2>Data Scientist</h2>
+                    <p>A data scientist's work involves extracting meaningful insights from large and complex datasets to help businesses or organizations make informed decisions.Data Collection and Cleaning,Modeling and Algorithms,Data Visualization.</p>
+                    <a href="">Learn More</a>
+            </div>
+            
+  
+              --->
+
+                <!-----
+                 <div>
+                <i class="fa-brands fa-app-store-ios"></i>
+                <h2>Data Engineering</h2>
+                    <p>A Data Engineer is responsible for designing, constructing, and maintaining the architecture and systems that process large sets of data. Their primary focus is ensuring the flow, storage, and accessibility of data across an organization. Data Pipeline Development,Database Management,Data Integration.</p>
+                    <a href="">Learn More</a>
+                    </div>
+            -->
+
+
+
+            
+            </div>
+            </div>
+            </div>
+            <!--------------Portfolio----------------->
+            <div id="portfolio">
+                <div class="container">
+                    <h1 class="sub-title">My Work</h1>
+                    <div class="work-list">
+                        <div class="work">
+                            <img src="IMAGE/1_p3v1kWICEUhjkDlBacWDYA.png" >
+                            <div class="layer">
+                                <h3>Exploratory Data Analysis </h3>
+                                <p>In Jupyter Notebook, Telecom Churn Analysis.</p>
+                                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <div class="work">
+                            <img src="IMAGE/213707717-bfc9f479-52d9-407b-99e1-e94db7ae10a3.png">
+                            <div class="layer">
+                                <h3>SQL Project </h3>
+                                <p>using SQL, Sales Analysis.</p>
+                                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <div class="work">
+                            <img src="IMAGE/Tableau-charts.png">
+                            <div class="layer">
+                                <h3>Dashboard Designing in power bi </h3>
+                                <p>In power bi, Car Market Analysis.</p>
+                                <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="#" class="btn">See More</a>
+                </div>
+            </div>
+            <!--------------------------Contact-------------------------------------->
+            <div id="contact">
+            <div class="contact">
+                <div class="container">
+                    <div class="row">
+                        <div class="contact-left">
+                            <h1 class="sub-title">Contact Me</h1>
+                            <p><i class="fa-solid fa-paper-plane"></i>nikhileshbhandari9548@gmail.com</p>
+                            <p><i class="fa-solid fa-phone"></i>9548476397</p>
+                           <div class="social-icons">
+                            <!---<a href=""><i class="fa-brands fa-facebook"></i></a>
+                            <a href=""><i class="fa-brands fa-instagram"></i></a>IMAGE/DocScanner 03-Sep-2024 4-47 pm.pdf---->
+
+                           
+
+                            <a href="https://www.linkedin.com/in/nikhilesh-bhandari-5a1394373/"><i class="fa-brands fa-linkedin"></i></a> 
+
+                           </div>
+                           <a href="https://github.com/Nikhilesh5256/Nikhilesh_Resume/blob/main/Nikhilesh_Resume.pdf" Download class="btn btn2">Download CV</a>
+                        </div>
+
+                        <div class="contact-right"></div>
+                        <form name="submit-to-google-sheet">
+                            <input type="text" name="Name" placeholder="Your Name" required>
+                            <input type="email" name="Email" placeholder="Your Email" required>
+                            <textarea name="Message" rows="6" placeholder="Yout Message"></textarea>
+                            <button type="submit" class="btn btn2">Submit</button>
+                        </form>
+                        <span id="msg"></span>
+                    </div>
+                </div>
+                <div class="copyright">
+                    <p>| Created By Nikhilesh Bhandari | All Rights Reserved |</p>
+                </div>
+            </div>
+        </div>
+    <script>
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+
+        function opentab(tabname){
+            for(tablink of tablinks){
+                tablink.classList.remove("active-link");
+            }
+            for(tabcontent of tabcontents){
+                tabcontent.classList.remove("active-tab");
+            }
+            event.currentTarget.classList.add("active-link");
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+    </script>
+
+    <script>
+        var sidemenu = document.getElementById("sidemenu");
+
+        function openmenu(){
+            sidemenu.style.right = "0";
+        }
+        function closemenu(){
+            sidemenu.style.right = "-200px";
+        }
+    </script>
+    <script>
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbxylmh7H4P2BoOe4cL9EP7tGq2_qNil9B9M7f3D48Fo1wRzbhaU3oMGFl-x1M4NTYV0rg/exec'
+        const form = document.forms['submit-to-google-sheet']
+        const msg = document.getElementById("msg")
+      
+        form.addEventListener('submit', e => {
+          e.preventDefault()
+          fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+            .then(response => {
+                msg.innerHTML = "Message Sent Successfully"
+                setTimeout(function(){
+                    msg.innerHTML = ""
+                },5000)
+                form.reset()
+            })
+            .catch(error => console.error('Error!', error.message))
+        })
+        <!-----------------------
+        const toggleButton = document.getElementById('mode-toggle');
+const body = document.body;
+
+toggleButton.addEventListener('click', () => {
+    body.classList.toggle('dark-mode');
+    
+    if (body.classList.contains('dark-mode')) {
+        toggleButton.textContent = 'Switch to Light Mode';
+    } else {
+        toggleButton.textContent = 'Switch to Dark Mode';
+    }
+});------------------------>
+  </script>
+
+</body>
+
+</html>
+
+
+<script>
+  // Extended SpeechRecognition: keeps "scroll" and adds section navigation
+  const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (SpeechRecognition) {
+    const recognition = new SpeechRecognition();
+    recognition.continuous = true;  // keep listening
+    recognition.interimResults = false;
+    recognition.lang = "en-US";
+
+    // mapping of synonyms -> element IDs
+    const sections = [
+      { keys: ["home", "header"], id: "header" },
+      { keys: ["about"], id: "about" },
+      { keys: ["services"], id: "services" },
+      { keys: ["portfolio", "work"], id: "portfolio" },
+      { keys: ["contact", "resume"], id: "contact" },
+      { keys: ["skills", "skill"], id: "skills" },
+      { keys: ["experience", "work", "jobs"], id: "experience" },
+      { keys: ["education", "qualification", "study"], id: "education" }
+    ];
+
+    // helper: try to open a tab link (so your opentab(...) works via a click event)
+    function tryActivateTab(tabName) {
+      try {
+        // find a tab-link element whose text or onclick mentions the tabName
+        const links = Array.from(document.getElementsByClassName("tab-links"));
+        for (const l of links) {
+          const txt = (l.textContent || "").trim().toLowerCase();
+          const onclick = (l.getAttribute && l.getAttribute("onclick")) || "";
+          if (txt.includes(tabName) || onclick.toLowerCase().includes(tabName)) {
+            // dispatch a click so your existing opentab handler receives an event
+            l.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true }));
+            return true;
+          }
+        }
+      } catch (e) { console.warn("tryActivateTab error:", e); }
+      return false;
+    }
+
+    // helper: scroll to element, optionally activating tab first
+    function goToId(id) {
+      const el = document.getElementById(id);
+      if (!el) return false;
+      // if it's one of the tab sections, try to activate the tab first so content becomes visible
+      if (["skills", "experience", "education"].includes(id)) {
+        tryActivateTab(id);
+        // allow a short delay for tab activation to apply classes
+        setTimeout(() => el.scrollIntoView({ behavior: "smooth", block: "start" }), 120);
+      } else {
+        el.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+      return true;
+    }
+
+    recognition.onresult = (event) => {
+      const transcript = event.results[event.results.length - 1][0].transcript.trim().toLowerCase();
+      console.log("Heard:", transcript);
+
+      // keep original scroll command
+      if (transcript.includes("scroll")) {
+        window.scrollBy({ top: 200, behavior: "smooth" });
+        return; // if they said scroll and a section name together, prefer scroll action first
+      }
+
+      // try match any section keywords (longer keys first)
+      for (const s of sections) {
+        for (const k of s.keys.sort((a,b)=>b.length-a.length)) {
+          const re = new RegExp("\\b" + k.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b", "i");
+          if (re.test(transcript)) {
+            const ok = goToId(s.id);
+            if (!ok) console.log("Section id not found in page:", s.id);
+            return; // matched one section — stop processing
+          }
+        }
+      }
+
+      // fallback: try to match any anchor href text
+      const words = transcript.split(/\s+/).filter(Boolean);
+      for (const w of words) {
+        const anchors = Array.from(document.querySelectorAll("a[href^='#']"));
+        for (const a of anchors) {
+          const txt = (a.textContent || a.innerText || "").trim().toLowerCase();
+          if (!txt) continue;
+          if (txt.includes(w) || w.includes(txt)) {
+            const hrefId = a.getAttribute("href").replace("#", "");
+            if (document.getElementById(hrefId)) {
+              goToId(hrefId);
+              return;
+            }
+          }
+        }
+      }
+
+      console.log("No navigation match for:", transcript);
+    };
+
+    recognition.onerror = (e) => {
+      console.error("Error:", e.error);
+    };
+
+    recognition.onend = () => {
+      // restart automatically (safe)
+      try { recognition.start(); } catch (err) { /* ignore double-start errors */ }
+    };
+
+    // start listening (if your environment allows mic access)
+    try { recognition.start(); } catch (err) { console.warn("Could not start recognition:", err); }
+  } else {
+    console.warn("Speech Recognition not supported in this browser");
+  }
+</script>
+
+
+</body>
+</html>
